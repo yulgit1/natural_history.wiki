@@ -8,3 +8,5 @@ sudo yum install libtool autoconf automake bison build-essential libreadline zli
 sudo ram install 2.4.2
 sudo yum install java-1.8.0-devel -y
 sudo update-alternatives --config java
+
+https://github.com/yulgit1/natural_history.git
