@@ -9,4 +9,5 @@ sudo ram install 2.4.2
 sudo yum install java-1.8.0-devel -y
 sudo update-alternatives --config java
 
-https://github.com/yulgit1/natural_history.git
+sudo git clone https://github.com/yulgit1/natural_history.git
+sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
