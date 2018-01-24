@@ -14,3 +14,6 @@ sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
 
 sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
+
+vi .ruby-version
+  ruby-2.4.2
