@@ -1,3 +1,4 @@
+https://docs.aws.amazon.com/efs/latest/ug/mount-fs-auto-mount-onreboot.html
 #cloud-config
 package_upgrade: true
 packages:
@@ -9,7 +10,7 @@ runcmd:
 
 configure security group
 
-note had to run manually:
+note: above auto mount didn't work with my reused ami, had to run manually:
 sudo yum install nfs-utils
 sudo chmod 666 /etc/fstab
 sudo mkdir -p /var/www/html/bertram-images/
