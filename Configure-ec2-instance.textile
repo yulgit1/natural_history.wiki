@@ -26,6 +26,7 @@ sudo rm -rf zzflow1
 sudo rm -rf zz_interface
 
 cd /opt/blacklight-jetty
+TODO: add bertram2 core and schema
 java -jar start.jar
 
 cd /opt/natural_history
@@ -35,4 +36,4 @@ bundle install
 bundle exec rake db:migrate
 rails s
 
-<schema.xml new solr core>
+TODO:upload images
