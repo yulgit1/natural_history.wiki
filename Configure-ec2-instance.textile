@@ -36,4 +36,4 @@ bundle install
 bundle exec rake db:migrate
 rails s
 
-TODO:upload images
+scp -i "ycba-test.pem" /Users/erjhome/RubymineProjects/Amy_Natural_History/iiif-images ec2-user@10.5.96.214:/var/www/html/bertram-images/.
