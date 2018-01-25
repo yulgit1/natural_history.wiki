@@ -1,19 +1,8 @@
-ssh -i "ycba-test.pem" ec2-user@10.5.96.139
+ssh -i "ycba-test.pem" ec2-user@10.5.96.214
 
-sudo yum update
-sudo yum install readline-devel git make zlib-devel sqlite-devel.x86_64 gcc g++
-gpg —keyserver hkp://keys.gnupg.net —recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
-sudo yum install patch
-sudo yum install libtool autoconf automake bison build-essential libreadline zlib1g libyaml libc6 libgdbm ncurses
-sudo rvm install 2.4.2
-sudo yum install java-1.8.0-devel -y
-sudo update-alternatives --config java
-
+cd /opt
 sudo git clone https://github.com/yulgit1/natural_history.git
 sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
 
 sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
-
-vi .ruby-version
-  ruby-2.4.2
