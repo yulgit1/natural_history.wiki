@@ -46,3 +46,9 @@ add rubyracer gem to Gemfile
 bundle install
 bundle exec rake db:migrate
 rails s
+
+cd /opt/natural_history
+ps -efw | grep puma
+
+cd /opt/blacklight-jetty
+java -jar start.jar > solr.log &
