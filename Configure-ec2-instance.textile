@@ -3,7 +3,6 @@ ssh -i "ycba-test.pem" ec2-user@10.5.96.214
 cd /opt
 sudo git clone https://github.com/yulgit1/natural_history.git
 sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
-
 sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
 
