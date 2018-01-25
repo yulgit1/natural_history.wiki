@@ -1,0 +1,2 @@
+../natural_history/app/views/catalog/_thumbnail_default.html.erb
+<%= image_tag(document[:iiif_thumbnail_s].gsub("localhost","10.5.96.214")) unless document[:iiif_thumbnail_s].nil?  %>
