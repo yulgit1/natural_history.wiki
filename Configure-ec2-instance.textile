@@ -37,3 +37,5 @@ bundle exec rake db:migrate
 rails s
 
 scp -i "ycba-test.pem" /Users/erjhome/RubymineProjects/Amy_Natural_History/iiif-images ec2-user@10.5.96.214:/var/www/html/bertram-images/.
+cp -r iiif-images/. . (fix, should have copied files direct, not directory)
+rm -r iiid-images
