@@ -7,3 +7,13 @@ sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
 
 <clean up legacy stuff from image>
+
+cd /opt/blacklight-jetty
+java -jar start.jar
+
+cd /opt/natural_history
+gem install bundler
+add rubyracer gem to Gemfile
+bundle install
+bundle exec rake db:migrate
+rails s
