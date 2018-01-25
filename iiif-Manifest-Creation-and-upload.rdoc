@@ -6,3 +6,6 @@ image_directory = '/Users/erjhome/RubymineProjects/Amy_Natural_History/images'
 url_prefix = 'http://10.5.96.214:3000' #instance_manifests
 manifest_directory = "/Users/erjhome/RubymineProjects/Amy_Natural_History/instance_manifests"
 generate_manifests(image_directory, url_prefix, manifest_directory)
+
+empty and upload manfifest_directory to:
+https://s3.amazonaws.com/bertrammanifests
