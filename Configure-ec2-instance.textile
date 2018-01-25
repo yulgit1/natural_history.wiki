@@ -6,6 +6,7 @@ sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
 sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
 
+#remove ami image artifacts
 cd ~
 rm backend.out
 rm creds.txt
