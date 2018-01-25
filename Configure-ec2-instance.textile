@@ -26,16 +26,27 @@ sudo rm -rf zzflow1
 sudo rm -rf zz_interface
 
 cd /opt/blacklight-jetty
-TODO: add bertram2 core and schema
 java -jar start.jar
+create tunnel: ssh -i "ycba-test.pem" -L 8983:localhost:8983 ec2-user@10.5.96.214
+copy core: scp —r i "ycba-test.pem" /Users/erjhome/github_clones/blacklight-jetty/solr/bertram2 ec2-user@10.5.96.214:/opt/blacklight-jetty/solr/.
+rm core.properties
+create bertram2 core in interface
+
+
+
+copy iiif images:
+scp -r -i "ycba-test.pem" /Users/erjhome/RubymineProjects/Amy_Natural_History/iiif-images ec2-user@10.5.96.214:/var/www/html/bertram-images/.
+cp -r iiif-images/. . (fix, should have copied files direct, not directory)
+rm -r iiid-images
 
 cd /opt/natural_history
+add to riiif-initializer: Riiif::Image.file_resolver.base_path = '/var/www/html/bertram-images'
 gem install bundler
 add rubyracer gem to Gemfile
 bundle install
 bundle exec rake db:migrate
 rails s
 
-scp -i "ycba-test.pem" /Users/erjhome/RubymineProjects/Amy_Natural_History/iiif-images ec2-user@10.5.96.214:/var/www/html/bertram-images/.
+scp -r -i "ycba-test.pem" /Users/erjhome/RubymineProjects/Amy_Natural_History/iiif-images ec2-user@10.5.96.214:/var/www/html/bertram-images/.
 cp -r iiif-images/. . (fix, should have copied files direct, not directory)
 rm -r iiid-images
