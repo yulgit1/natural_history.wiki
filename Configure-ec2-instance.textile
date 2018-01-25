@@ -17,3 +17,5 @@ add rubyracer gem to Gemfile
 bundle install
 bundle exec rake db:migrate
 rails s
+
+<schema.xml new solr core>
