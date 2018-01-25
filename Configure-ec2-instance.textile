@@ -28,7 +28,7 @@ sudo rm -rf zz_interface
 cd /opt/blacklight-jetty
 java -jar start.jar
 create tunnel: ssh -i "ycba-test.pem" -L 8983:localhost:8983 ec2-user@10.5.96.214
-copy core: scp —r i "ycba-test.pem" /Users/erjhome/github_clones/blacklight-jetty/solr/bertram2 ec2-user@10.5.96.214:/opt/blacklight-jetty/solr/.
+copy core: scp -r -i "ycba-test.pem" /Users/erjhome/github_clones/blacklight-jetty/solr/bertram2 ec2-user@10.5.96.214:/opt/blacklight-jetty/solr/.
 rm core.properties
 create bertram2 core in solr admin interface
 
