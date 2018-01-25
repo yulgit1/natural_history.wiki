@@ -9,3 +9,18 @@ generate_manifests(image_directory, url_prefix, manifest_directory)
 
 empty and upload manfifest_directory to:
 https://s3.amazonaws.com/bertrammanifests
+
+add bucket policy:
+{
+    "Version": "2012-10-17",
+    "Id": "Policy1516911489262",
+    "Statement": [
+        {
+            "Sid": "Stmt1516911475269",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bertrammanifests/*"
+        }
+    ]
+}
