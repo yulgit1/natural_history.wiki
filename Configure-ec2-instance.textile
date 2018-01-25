@@ -6,7 +6,14 @@ sudo git clone https://github.com/projectblacklight/blacklight-jetty.git
 sudo chown -R ec2-user: /opt/blacklight-jetty
 sudo chown -R ec2-user: /opt/natural_history
 
-<clean up legacy stuff from image>
+cd ~
+rm backend.out
+rm creds.txt
+rm frontend.out
+rm mount.sh
+rm start_backend.sh
+rm startup_frotend.sh
+rm start_frontend.sh
 
 cd /opt/blacklight-jetty
 java -jar start.jar
