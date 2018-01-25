@@ -15,6 +15,15 @@ rm mount.sh
 rm start_backend.sh
 rm startup_frotend.sh
 rm start_frontend.sh
+cd /opt
+sudo rm -rf bkup_apps
+sudo rm -rf checkfile
+sudo rm -rf dam
+sudo rm -rf images_output
+sudo rm -rf process_queue
+sudo rm -rf thumbs_output
+sudo rm -rf zzflow1
+sudo rm -rf zz_interface
 
 cd /opt/blacklight-jetty
 java -jar start.jar
