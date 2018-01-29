@@ -47,7 +47,7 @@ bundle install
 bundle exec rake db:migrate
 
 cd /opt/natural_history
-ps -efw | grep puma
+bundle exec puma -C config/puma.rb
 
 cd /opt/blacklight-jetty
 java -jar start.jar > solr.log &
