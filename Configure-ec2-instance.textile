@@ -52,7 +52,8 @@ bundle exec puma -C config/puma.rb
 cd /opt/blacklight-jetty
 java -jar start.jar > solr.log &
 
-database.yml
+cd /opt/natural_history/config
+vi database.yml
 development:
   adapter: mysql2
   encoding: utf8
@@ -62,6 +63,17 @@ development:
   host: bartram-database.ctsmybupmova.us-east-1.rds.amazonaws.com
   port: 3306
 
+vi Gemfile
 gem 'mysql2', '0.4.10'
+
 bundle install
+
 rake db:migrate
+
+cd app/controllers
+vi application_controller.rb
+(comment out redirect in block_foreign_hosts)
+
+cd app/views/devise/shared/
+vi _links.html.erb
+(supress signup and forgot your password)
