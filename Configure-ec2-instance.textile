@@ -52,6 +52,7 @@ bundle exec puma -C config/puma.rb
 cd /opt/blacklight-jetty
 java -jar start.jar > solr.log &
 
+database.yml
 development:
   adapter: mysql2
   encoding: utf8
