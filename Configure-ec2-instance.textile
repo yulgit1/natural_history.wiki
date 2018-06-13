@@ -51,3 +51,15 @@ bundle exec puma -C config/puma.rb
 
 cd /opt/blacklight-jetty
 java -jar start.jar > solr.log &
+
+development:
+  adapter: mysql2
+  encoding: utf8
+  database: bartram_database
+  username: bartram_db_user
+  password: *********
+  host: bartram-database.ctsmybupmova.us-east-1.rds.amazonaws.com
+  port: 3306
+gem 'mysql2', '0.4.10'
+bundle install
+rake db:migrate
