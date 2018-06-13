@@ -60,6 +60,7 @@ development:
   password: *********
   host: bartram-database.ctsmybupmova.us-east-1.rds.amazonaws.com
   port: 3306
+
 gem 'mysql2', '0.4.10'
 bundle install
 rake db:migrate
