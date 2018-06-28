@@ -65,6 +65,7 @@ development:
 
 vi Gemfile
 gem 'mysql2', '0.4.10'
+uncomment therubyracer
 
 bundle install
 
@@ -77,3 +78,5 @@ vi application_controller.rb
 cd app/views/devise/shared/
 vi _links.html.erb
 (supress signup and forgot your password)
+
+bundle exec puma -C config/puma.rb
