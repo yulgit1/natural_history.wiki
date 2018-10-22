@@ -1,5 +1,5 @@
 Bertram Deployment plan:
-1) amazon: https://auth.yale.edu/idp/profile/SAML2/Unsolicited/SSO?providerId=urn:amazon:webservices
+1) amazon: ycba
 2) https://docs.aws.amazon.com/efs/latest/ug/gs-step-two-create-efs-resources.html
 3) ec2 instance
 https://docs.aws.amazon.com/efs/latest/ug/mount-fs-auto-mount-onreboot.html
