@@ -1,0 +1,13 @@
+[ec2-user@ip-10-5-96-214 config]$ crontab -l
+@reboot /opt/blacklight-jetty/solr_boot.sh
+@reboot /opt/natural_history/blacklight_boot.sh
+
+[ec2-user@ip-10-5-96-214 config]$ more /opt/blacklight-jetty/solr_boot.sh
+#!/bin/bash
+cd /opt/blacklight-jetty
+/usr/bin/java -jar start.jar > solr1.log 2>&1 &
+
+#!/bin/bash
+cd /opt/natural_history
+source /home/ec2-user/.rvm/environments/ruby-2.4.1@bartram
+bundle exec puma -C config/puma.rb
