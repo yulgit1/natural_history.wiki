@@ -1,2 +1,2 @@
 see:\
-notes/amazon_2023_upgrade.txt
+notes/amazon2023_upgrade.txt
