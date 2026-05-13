@@ -2,6 +2,12 @@ sudo vi /etc/systemd/system/puma.service\
 sudo systemctl edit puma.service (test only, doesn't commit)\
 sudo systemctl edit --full puma.service
 
+
+sudo cp /opt/natural_history/scripts/puma.service /etc/systemd/system/puma.service\
+sudo systemctl daemon-reload\
+sudo systemctl enable puma\
+sudo systemctl start puma\
+
 [Unit]
    2 Description=Puma HTTP Server (natural_history)                                                                                                                                                                                                 
    3 After=network.target
