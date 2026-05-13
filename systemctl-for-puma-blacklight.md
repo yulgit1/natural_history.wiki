@@ -8,6 +8,9 @@ sudo systemctl daemon-reload\
 sudo systemctl enable puma\
 sudo systemctl start puma\
 
+for solr using crontab -e\
+@reboot /opt/solr_boot.sh
+
 [Unit]
    2 Description=Puma HTTP Server (natural_history)                                                                                                                                                                                                 
    3 After=network.target
