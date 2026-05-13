@@ -1,4 +1,4 @@
-sudo vi /etc/systemd/system/cia-solr.service\
+sudo vi /etc/systemd/system/puma.service\
 sudo systemctl edit puma.service (test only, doesn't commit)\
 sudo systemctl edit --full puma.service
 
